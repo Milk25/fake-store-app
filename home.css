@@ -1,0 +1,16 @@
+.font {
+    text-align: center;
+}
+span {
+    font-size: 45px;
+    color: seagreen;
+}
+.para {
+    text-align: center;
+    font-size: xx-large;
+}
+img {
+    text-align: center;
+    height: 1100px;
+    width: 2300px;
+}
